@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Rust Terminal
+Comment=A custom built text-mode shell GUI
+Exec=/home/vaibhav/Documents/myWorkspace/rust-terminal/target/debug/rust-terminal
+Icon=/home/vaibhav/Documents/myWorkspace/rust-terminal/icon.png
+Terminal=false
+Categories=Utility;TerminalEmulator;
